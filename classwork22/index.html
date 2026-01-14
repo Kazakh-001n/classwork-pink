@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Flashcard Study UI</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="page">
+
+    <!-- HEADER -->
+    <header class="header">
+        <div class="logo">
+            <div class="logo-icon"></div>
+            <span>Flashcard</span>
+        </div>
+
+        <div class="header-buttons">
+            <button class="active">Study Mode</button>
+            <button>All Cards</button>
+        </div>
+    </header>
+
+    <!-- MAIN GRID -->
+    <main class="main-grid">
+
+        <!-- LEFT SIDE -->
+        <section class="flashcard-area">
+
+            <!-- TOP CONTROLS -->
+            <div class="controls">
+                <div class="control-left">
+                    <select>
+                        <option>All Categories</option>
+                    </select>
+                    <label>
+                        <input type="checkbox">
+                        Hide Mastered
+                    </label>
+                </div>
+
+                <button class="shuffle-btn">🔀 Shuffle</button>
+            </div>
+
+            <!-- FLASHCARD -->
+            <div class="flashcard">
+                <div class="tag">Web Development</div>
+
+                <h1>What does HTML stand for?</h1>
+                <p class="hint">Click to reveal answer</p>
+
+                <!-- icon / decoration place -->
+                <div class="flashcard-icon"></div>
+            </div>
+
+            <!-- ACTIONS -->
+            <div class="actions">
+                <button class="know">I Know This</button>
+                <button class="reset">Reset Progress</button>
+            </div>
+
+            <!-- NAV -->
+            <div class="navigation">
+                <button>← Previous</button>
+                <span>Card 1 of 40</span>
+                <button>Next →</button>
+            </div>
+
+        </section>
+
+        <!-- RIGHT SIDE -->
+        <aside class="stats">
+
+            <h2>Study Statistics</h2>
+
+            <div class="stat-card blue">
+                <div>
+                    <p>Total Cards</p>
+                    <h3>40</h3>
+                </div>
+                <div class="stat-icon"></div>
+            </div>
+
+            <div class="stat-card green">
+                <div>
+                    <p>Mastered</p>
+                    <h3>11</h3>
+                </div>
+                <div class="stat-icon"></div>
+            </div>
+
+            <div class="stat-card pink">
+                <div>
+                    <p>In Progress</p>
+                    <h3>21</h3>
+                </div>
+                <div class="stat-icon"></div>
+            </div>
+
+            <div class="stat-card purple">
+                <div>
+                    <p>Not Started</p>
+                    <h3>8</h3>
+                </div>
+                <div class="stat-icon"></div>
+            </div>
+
+        </aside>
+
+    </main>
+
+</div>
+
+</body>
+</html>
